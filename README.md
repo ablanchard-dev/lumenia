@@ -1,12 +1,15 @@
-# Lumenia
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/lumenia-mobile.gif">
+  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/lumenia.gif" alt="Lumenia · Two interlocking loops representing turns in a conversation" width="100%">
+</picture>
+
+<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; FastAPI · SQLite &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/lumenia.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/lumenia.jpg)</sub>
+
+[Run](#run) &nbsp; · &nbsp; [Tests](#tests) &nbsp; · &nbsp; [Disclaimer](#disclaimer)
 
 [![CI](https://github.com/ablanchard-dev/lumenia/actions/workflows/ci.yml/badge.svg)](https://github.com/ablanchard-dev/lumenia/actions/workflows/ci.yml)
 
-Conversational assistant for neurodivergent profiles (gifted/HPI, Asperger/ASD, ADHD).
-
-A chat to unblock a task, put down a looping thought, or prepare a difficult
-conversation. Direct tone, no judgment, no medical jargon. A FastAPI backend that also
-serves the UI; an LLM via chained free providers; local data.
+Lumenia helps neurodivergent people start a task, put a recurring thought into words or prepare for a difficult conversation. A FastAPI server delivers the chat interface and routes requests to an available language model provider.
 
 Full-stack: FastAPI + SQLite + a served SPA, a multi-provider LLM chain with failover,
 a **server-enforced** access gate, and a blocking crisis-safety check — packaged with
@@ -20,7 +23,6 @@ distress in France: **3114** (suicide prevention, free, 24/7) or 15 (medical eme
 ![Lumenia home screen](docs/lumenia.png)
 
 ![Lumenia consent screen: data, medical and crisis-line disclosures](docs/lumenia-consent.png)
-
 
 ## Run
 

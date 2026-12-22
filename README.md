@@ -24,6 +24,27 @@ distress in France: **3114** (suicide prevention, free, 24/7) or 15 (medical eme
 
 ![Lumenia consent screen: data, medical and crisis-line disclosures](docs/lumenia-consent.png)
 
+<details>
+<summary><strong>A conversation from the first screen</strong> · Diagram and example</summary>
+
+```mermaid
+flowchart TD
+A[Consent] --> B[Entry questions]
+B --> C{Server grants access?}
+C -->|Yes| D[Chat]
+C -->|No| E[Gated response]
+D --> F[Provider routing]
+classDef core fill:#191920,stroke:#FF509E,color:#FFF7FB
+class C core
+```
+
+Try a concrete request such as “Help me split cleaning my desk into three steps.” The [data notes](#how-it-works) explain which records stay in the browser, which are stored in SQLite and what the model provider receives.
+
+**Suggested next check**  
+Test the same request before and after the entry gate clears. Check the API response as well as the visible screen.
+
+</details>
+
 ## Run
 
 Requirements: Python 3.11 — the version both images ship (`FROM python:3.11-slim`) and the one CI validates. At least one free API key is recommended (links are in
@@ -132,3 +153,9 @@ blocking: any change to `backend/app/chat.py` must keep it green.
 Lumenia is not a medical device and does not replace a health professional. In
 distress: 3114 (France's national suicide-prevention line, free, 24/7) or 15 (medical
 emergencies).
+
+---
+
+<a href="https://github.com/ablanchard-dev"><img width="100%" src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/edb1c33353f4785d3991c06272c768fb8bdbb7b2/assets/motion-hd/signature.gif" alt="DXT Research · Alexandre Blanchard"></a>
+
+[Profile](https://github.com/ablanchard-dev) &nbsp; / &nbsp; [ClaimCheck](https://github.com/ablanchard-dev/claimcheck#readme) &nbsp; · &nbsp; [Warzone AI Montage](https://github.com/ablanchard-dev/warzone-ai-montage#readme) &nbsp; / &nbsp; [All repositories](https://github.com/ablanchard-dev?tab=repositories)

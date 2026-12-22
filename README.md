@@ -1,9 +1,9 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/lumenia-mobile.gif">
-  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/lumenia.gif" alt="Lumenia · Two interlocking loops representing turns in a conversation" width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/853e09f7b20396080fbace644822a79ba9302100/assets/motion-hd/lumenia-mobile.gif">
+  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/853e09f7b20396080fbace644822a79ba9302100/assets/motion-hd/lumenia.gif" alt="Lumenia · Two interlocking loops representing turns in a conversation" width="100%">
 </picture>
 
-<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; FastAPI · SQLite &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/lumenia.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/lumenia.jpg)</sub>
+<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; FastAPI · SQLite &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/853e09f7b20396080fbace644822a79ba9302100/assets/motion-hd/lumenia.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/lumenia.jpg)</sub>
 
 [Run](#run) &nbsp; · &nbsp; [Tests](#tests) &nbsp; · &nbsp; [Disclaimer](#disclaimer)
 
